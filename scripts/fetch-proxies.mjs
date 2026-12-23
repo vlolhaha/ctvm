@@ -19,6 +19,11 @@ const GLOBAL_SOURCES = [
   { url: 'https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks5&timeout=8000&country=all&ssl=all&anonymity=all', proto: 'socks5' },
   { url: 'https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt', proto: 'auto' },
   { url: 'https://raw.githubusercontent.com/hookzof/socks5_list/master/proxy.txt', proto: 'socks5' },
+  // Thêm: Thordata / Proxmint / VPSLab / Geonode
+  { url: 'https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/all.txt', proto: 'http' },
+  { url: 'https://raw.githubusercontent.com/proxmint/free-proxy-list/main/proxies/all.txt', proto: 'auto' },
+  { url: 'https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks5_all.txt', proto: 'socks5' },
+  { url: 'https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc', proto: 'json-geonode' },
 ];
 
 const COUNTRY_SOURCES = country ? [
